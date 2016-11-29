@@ -114,7 +114,7 @@ Google Cloud利用のための設定
 ```bash
 $ export GCP_PROJECT_ID=<ご自身のプロジェクトID>
 $ sudo gcloud components update
-$ gcloud config set project $GCP_PROJECT_ID
+$ sudo gcloud config set project $GCP_PROJECT_ID
 ```
 
 Dockerイメージのダウンロード
