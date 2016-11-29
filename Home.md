@@ -99,7 +99,7 @@ $ docker-machine create --driver google \
   --google-project $GCP_PROJECT_ID \
   --google-zone asia-northeast1-a \
   --google-machine-type n1-standard-1 \
-  --google-machine-image https://www.googleapis.com/compute/v1/projects/centos-cloud/global/images/centos-7-v20160921 \
+  --google-machine-image https://www.googleapis.com/compute/v1/projects/ubuntu-os-cloud/global/images/ubuntu-1404-trusty-v20161109 \
   webserver
 ```
 仮想マシンへのログイン
