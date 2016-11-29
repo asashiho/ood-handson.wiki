@@ -105,7 +105,7 @@ $ docker-machine create --driver google \
 仮想マシンへのログイン
 
 ```bash
-$ cat /etc/redhat-release
+$ cat /etc/issue
 ```
 
 
