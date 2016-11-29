@@ -161,12 +161,6 @@ $ gcloud container clusters get-credentials web-cluster --zone=asia-northeast1-a
 $ kubectl get nodes
 ```
 
-デプロイ設定ファイルの作成
-
-```bash
-$ vi deployment.yaml
-```
-
 コンテナの起動
 
 ```bash
